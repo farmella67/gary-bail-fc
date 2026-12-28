@@ -33,15 +33,11 @@
     .seccion h2{font-style:italic;letter-spacing:2px;color:#ffcc00;text-shadow:0 0 15px #ff9900}
     .seccion p{color:#cce0ff;font-size:18px;line-height:1.7}
     .fotoEquipo{width:100%;max-width:720px;border-radius:18px;border:3px solid #ffcc00;box-shadow:0 15px 35px #000a;margin:18px auto;display:block;transition:.3s}
-    .fotoEquipo:hover{transform:scale(1.02) rotate(-.5deg)}
-    .btnWapetones{background:linear-gradient(135deg,#ffcc00,#ff6600,#ff0066);color:white;border:3px solid white;padding:20px 28px;border-radius:35px;font-size:22px;font-weight:bold;cursor:pointer;margin:28px 10px 45px 10px;box-shadow:0 0 30px #ff6600;animation:pulso 1.8s ease-in-out infinite;transition:.25s;max-width:92%}
-    .btnWapetones:hover{transform:scale(1.08) rotate(-1deg)}
+    .btnWapetones{background:linear-gradient(135deg,#ffcc00,#ff6600,#ff0066);color:white;border:3px solid white;padding:20px 28px;border-radius:35px;font-size:22px;font-weight:bold;cursor:pointer;margin:28px 10px 45px 10px;box-shadow:0 0 30px #ff6600;animation:pulso 1.8s ease-in-out infinite;max-width:92%}
     .auspiciadores{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;margin-top:20px}
-    .auspiciador{background:white;color:#001a4d;border-radius:16px;padding:18px;width:230px;box-shadow:0 10px 25px #000a;transition:.25s}
-    .auspiciador:hover{transform:translateY(-6px) rotate(-1deg)}
+    .auspiciador{background:white;color:#001a4d;border-radius:16px;padding:18px;width:230px;box-shadow:0 10px 25px #000a}
     .auspiciador img{width:100%;height:130px;object-fit:contain}
-    .auspiciador h3{margin:10px 0 4px 0}
-    .auspiciador p{color:#335;font-size:14px;margin:0}
+    .auspiciador h3{margin:10px 0 4px 0}.auspiciador p{color:#335;font-size:14px;margin:0}
     .botones{padding:18px}
     .botones button{background:linear-gradient(135deg,#0033ff,#00ccff);color:white;border:2px solid #ffcc00;padding:11px 20px;margin:5px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:16px;transition:.25s}
     .botones button:hover{transform:translateY(-4px) scale(1.08);background:linear-gradient(135deg,#ffcc00,#ff6600);color:black}
@@ -52,41 +48,33 @@
     .linea{position:absolute;top:50%;width:100%;border-top:3px solid #ffffffcc}
     .circulo{position:absolute;top:50%;left:50%;width:120px;height:120px;border:3px solid #ffffffcc;border-radius:50%;transform:translate(-50%,-50%)}
     .jugador{position:absolute;width:82px;height:82px;z-index:2;background:radial-gradient(circle at 30% 25%,#66ccff,#0033ff 55%,#001166);border:3px dashed white;border-radius:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:bold;font-size:12px;cursor:pointer;transition:all .4s;box-shadow:0 8px 20px #000a}
-    .jugador:hover{transform:translate(-50%,-58%) scale(1.13);border-color:#ffcc00}
     .jugador .ini{font-size:20px}.jugador .stats{font-size:10px;font-weight:normal;color:#ffeb99}
-    .numero{background:linear-gradient(135deg,#fff176,#ff9800);color:black;border-radius:50%;width:27px;height:27px;line-height:27px;font-size:14px;position:absolute;top:-8px;right:-8px;border:2px solid white;font-weight:bold;z-index:2;box-shadow:0 0 12px #ffcc00}
+    .numero{background:linear-gradient(135deg,#fff176,#ff9800);color:black;border-radius:50%;width:27px;height:27px;line-height:27px;font-size:14px;position:absolute;top:-8px;right:-8px;border:2px solid white;font-weight:bold;z-index:2}
     .capitan{background:gold;color:black;border-radius:50%;width:25px;height:25px;line-height:25px;font-size:14px;position:absolute;top:-8px;left:-8px;border:2px solid white;font-weight:bold;z-index:2;animation:flotar 1.6s ease-in-out infinite}
-    .editar{position:absolute;bottom:-6px;right:-6px;background:white;border:none;border-radius:50%;width:26px;height:26px;cursor:pointer;z-index:3;transition:.2s}
-    .editar:hover{transform:rotate(90deg) scale(1.2)}
+    .editar{position:absolute;bottom:-6px;right:-6px;background:white;border:none;border-radius:50%;width:26px;height:26px;cursor:pointer;z-index:3}
     .seleccionado{outline:4px solid #ffcc00}
     .banca{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
-    .tarjeta{width:88px;cursor:pointer;position:relative;padding:10px 5px;border-radius:14px;background:linear-gradient(160deg,#ffcc00,#ff8f00 45%,#8d5a00);color:#201400;clip-path:polygon(0 8%,18% 0,82% 0,100% 8%,100% 92%,82% 100%,18% 100%,0 92%);transition:.25s}
-    .tarjeta:hover{transform:translateY(-8px) rotate(-2deg) scale(1.07);filter:brightness(1.15)}
+    .tarjeta{width:88px;cursor:pointer;position:relative;padding:10px 5px;border-radius:14px;background:linear-gradient(160deg,#ffcc00,#ff8f00 45%,#8d5a00);color:#201400;clip-path:polygon(0 8%,18% 0,82% 0,100% 8%,100% 92%,82% 100%,18% 100%,0 92%)}
     .tarjeta .foto{width:65px;height:65px;margin:auto;position:relative;background:radial-gradient(circle at 30% 25%,#66ccff,#0033ff 60%,#001166);color:white;border:3px solid white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:bold}
     .tarjeta p{margin:6px 0 0 0;font-size:13px;font-weight:bold;color:#201400}
     .tarjeta .stats{font-size:11px;font-weight:bold}
-    .versus{font-size:34px;font-weight:bold;font-style:italic;margin:15px 0}
-    .versus span{color:#ffcc00}
+    .versus{font-size:34px;font-weight:bold;font-style:italic;margin:15px 0}.versus span{color:#ffcc00}
     #cuentaRegresiva{font-size:24px;color:#66ffcc;font-weight:bold}
-    #btnCalendario{display:none;background:linear-gradient(135deg,#00cc66,#009944);color:white;border:2px solid white;padding:13px 22px;border-radius:25px;font-size:17px;font-weight:bold;cursor:pointer;transition:.25s}
-    .partido{background:linear-gradient(90deg,#0033aa,#6600cc);border-left:6px solid #ffcc00;border-radius:12px;padding:13px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;transition:.25s}
+    #btnCalendario{display:none;background:linear-gradient(135deg,#00cc66,#009944);color:white;border:2px solid white;padding:13px 22px;border-radius:25px;font-size:17px;font-weight:bold;cursor:pointer}
+    .partido{background:linear-gradient(90deg,#0033aa,#6600cc);border-left:6px solid #ffcc00;border-radius:12px;padding:13px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
     .ganado{color:#66ff66;font-weight:bold}.perdido{color:#ff7777;font-weight:bold}.empatado{color:#ffcc00;font-weight:bold}
-    .tablas{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
-    .tablaCaja{flex:1;min-width:280px}
+    .tablas{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}.tablaCaja{flex:1;min-width:280px}
     table{width:100%;border-collapse:collapse;background:#000d2acc;border-radius:12px;overflow:hidden}
     th{background:linear-gradient(90deg,#ffcc00,#ff9800);color:black;padding:11px}
     td{padding:9px;border-bottom:1px solid #0033aa}
-    tbody tr:hover{background:#0033ff88}
-    tbody tr:first-child{background:#ffcc0033;font-weight:bold}
     #menu{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:linear-gradient(160deg,#fff,#ffe082);color:black;padding:25px;border-radius:18px;z-index:30;width:88vw;max-width:330px;box-shadow:0 0 45px #00ccff}
     #menu select,#menu button{font-size:18px;padding:8px;margin:6px;border-radius:10px}
     #estadoNube{color:#66ffcc;font-weight:bold;font-size:14px;margin:5px}
     @media(max-width:760px){
       #btnHamburguesa{display:block}
-      #menuLateral{width:240px;height:100vh;position:fixed;top:0;left:0;transform:translateX(-105%);transition:transform .35s ease;border-right:3px solid #ffcc00;border-bottom:none;padding:22px 14px}
+      #menuLateral{width:240px;transform:translateX(-105%);transition:transform .35s ease}
       #menuLateral.abierto{transform:translateX(0)}
-      #contenido{margin-left:0}
-      header{padding-top:80px}
+      #contenido{margin-left:0}header{padding-top:80px}
       header h1{font-size:34px}.tituloPagina{font-size:32px;padding:0 60px}
       .cancha{width:94vw;height:125vw}.panel{width:94vw}
       .jugador{width:68px;height:68px;font-size:11px}.contenedor{padding:10px}
@@ -107,16 +95,13 @@
       <header><img src="escudo.png"><h1>GARY BAIL FC</h1><p>Pichilemu - Fútbol 6 - Temporada 2027</p></header>
       <div class="seccion">
         <h2>👥 QUIÉNES SOMOS</h2>
-        <p>Somos <b style="color:#ffcc00;">Gary Bail FC</b>, un equipo de fútbol 6 de Pichilemu. El nombre nació por un meme, por esa frase legendaria: <i>"¿Qué te hace el Gary Bail cvl1@0? posta"</i> Y nos quedó perfecto.</p>
-        <img class="fotoEquipo" src="foto1.jpg" alt="Foto del equipo">
-        <p>Somos amigos que se juntaron a jugar, pero esto se puso serio. En la cancha dejamos todo, los que quedan en casa, nos mandan su aliento, y afuera somos la misma familia de siempre.</p>
-        <img class="fotoEquipo" src="foto2.jpg" alt="Foto del equipo jugando">
-        <p>Representamos a nuestra amistad en cada partido. Ganemos o perdamos, hay una frase que nunca falta cuando las cosas se ponen raras:</p>
+        <p>Somos <b style="color:#ffcc00;">Gary Bail FC</b>, un equipo de fútbol 6 de Pichilemu. El nombre nació por un meme, por esa frase legendaria: <i>"¿Qué te hace el Gary Bail culiao? posta"</i> Y nos quedó perfecto.</p>
+        <img class="fotoEquipo" src="foto1.jpg"><p>Somos amigos que se juntaron a jugar, pero esto se puso serio. En la cancha dejamos todo, los que quedan en casa, nos mandan su aliento, y afuera somos la misma familia de siempre.</p>
+        <img class="fotoEquipo" src="foto2.jpg"><p>Representamos a nuestra amistad en cada partido. Ganemos o perdamos, hay una frase que nunca falta cuando las cosas se ponen raras:</p>
         <p style="font-size:26px;font-style:italic;color:#ffcc00;font-weight:bold;">"¿Pa esta wea vinimos a jugar?" 💙💙</p>
-        <img class="fotoEquipo" src="foto3.jpg" alt="Foto de celebración">
+        <img class="fotoEquipo" src="foto3.jpg">
       </div>
-      <div class="seccion">
-        <h2>🤝 AUSPICIADORES OFICIALES</h2><p>Gracias a quienes creen en el Gary Bail.</p>
+      <div class="seccion"><h2>🤝 AUSPICIADORES OFICIALES</h2><p>Gracias a quienes creen en el Gary Bail.</p>
         <div class="auspiciadores">
           <div class="auspiciador"><img src="auspiciador1.png"><h3>Carnicería Chapala</h3><p>"La carne oficial del tercer tiempo"</p></div>
           <div class="auspiciador"><img src="auspiciador2.png"><h3>Gattavara SACI</h3><p>"Apoyando al Gary Bail desde siempre"</p></div>
@@ -130,7 +115,7 @@
       <h1 class="tituloPagina">⚽ ARMÁ A LOS WAPETONES</h1>
       <p id="estadoNube">☁️ Conectando con la nube...</p>
       <div class="botones">
-        <button id="btnCandado" onclick="alternarCandado()">🔐 Desbloquear para editar</button><br>
+        <button id="btnCandado" onclick="alternarCandado()">🔐 Bloquear para todos</button><br>
         <button onclick="cambiarFormacion('2-1-2')">2-1-2</button>
         <button onclick="cambiarFormacion('2-2-1')">2-2-1</button>
         <button onclick="cambiarFormacion('1-2-2')">1-2-2</button>
@@ -159,39 +144,35 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
   <script>
-    let proximo=null; let partidos=[];
+    let proximo=null;let partidos=[];
     let stats={'Iván Polanco':{pj:0,goles:0,asist:0},'Fiorenzo Armella':{pj:0,goles:0,asist:0},'Christofer Morales':{pj:0,goles:0,asist:0},'Benito Altamirano':{pj:0,goles:0,asist:0},'Ignacio Gattavara':{pj:0,goles:0,asist:0},'Francisco Gattavara':{pj:0,goles:0,asist:0},'Miguel Moraga':{pj:0,goles:0,asist:0},'Cesar Cornejo':{pj:0,goles:0,asist:0},'Marcelo Negrete':{pj:0,goles:0,asist:0},'Franco Aleuy':{pj:0,goles:0,asist:0},'Alonso Rojas':{pj:0,goles:0,asist:0},'Vicente Almonacid':{pj:0,goles:0,asist:0}};
-
     const firebaseConfig={apiKey:"AIzaSyCDmT0gCcTPG_1U4M186aFr0HNjd8orcoQ",authDomain:"gary-bail-fc.firebaseapp.com",databaseURL:"https://gary-bail-fc-default-rtdb.firebaseio.com",projectId:"gary-bail-fc",storageBucket:"gary-bail-fc.firebasestorage.app",messagingSenderId:"288272051176",appId:"1:288272051176:web:07c6632e45bd296af1125d"};
     firebase.initializeApp(firebaseConfig);
     const db=firebase.database();
     let cargandoDeNube=false;
 
-    // 🔐 CANDADO
+    // 🔐 CANDADO GLOBAL: siempre desbloqueado, hasta que alguien con la clave lo bloquee para todos
     const CLAVE_EQUIPO='6767';
-    let desbloqueado=sessionStorage.getItem('garyDesbloqueado')==='si';
+    let bloqueadoGlobal=false;
     function pintarCandado(){
-      document.getElementById('btnCandado').textContent=desbloqueado?'🔓 Desbloqueado, toca para bloquear':'🔐 Desbloquear para editar';
+      document.getElementById('btnCandado').textContent=bloqueadoGlobal?'🔓 Desbloquear para todos':'🔐 Bloquear para todos';
     }
     function alternarCandado(){
-      if(desbloqueado){
-        desbloqueado=false;sessionStorage.removeItem('garyDesbloqueado');pintarCandado();
-        document.getElementById('estadoNube').textContent='🔐 Bloqueado. Solo se puede mirar.';
-        return;
-      }
-      let clave=prompt('🔐 Clave del equipo:');
-      if(clave===CLAVE_EQUIPO){
-        desbloqueado=true;sessionStorage.setItem('garyDesbloqueado','si');pintarCandado();
-        document.getElementById('estadoNube').textContent='🔓 Desbloqueado. Ahora sí puedes editar.';
-      }else if(clave!==null){
-        alert('❌ Clave incorrecta po bro');
-      }
+      let clave=prompt(bloqueadoGlobal?'🔓 Clave para desbloquear para todos:':'🔐 Clave para bloquear para todos:');
+      if(clave===null)return;
+      if(clave!==CLAVE_EQUIPO){alert('❌ Clave incorrecta po bro');return;}
+      db.ref('bloqueo').set(!bloqueadoGlobal);
     }
     function puedeEditar(){
-      if(desbloqueado)return true;
-      alert('🔐 Está bloqueado. Aprieta "Desbloquear para editar" y pone la clave del equipo.');
+      if(!bloqueadoGlobal)return true;
+      alert('🔐 La formación está bloqueada para todos. Solo el que tiene la clave puede desbloquearla.');
       return false;
     }
+    db.ref('bloqueo').on('value',function(snap){
+      bloqueadoGlobal=snap.val()===true;
+      pintarCandado();
+      document.getElementById('estadoNube').textContent=bloqueadoGlobal?'🔐 Bloqueado para todos. Solo se puede mirar.':'🔓 Desbloqueado. Todos pueden editar y se guarda en la nube por 7 días.';
+    });
 
     function alternarMenu(){document.getElementById('menuLateral').classList.toggle('abierto');}
     function irA(pagina){
@@ -216,7 +197,7 @@
     function nombreCorto(n){return n.split(' ')[0];}
     function guardarNumeros(){localStorage.setItem('numeros',JSON.stringify(numeros));localStorage.setItem('capitan',capitan);guardar();}
     function guardar(){
-      if(!desbloqueado&&!cargandoDeNube)return;
+      if(bloqueadoGlobal&&!cargandoDeNube)return;
       let t=[];document.querySelectorAll('.jugador').forEach(function(p){t.push(p.dataset.nombre||'');});
       localStorage.setItem('titulares',JSON.stringify(t));localStorage.setItem('formacion',formacionActual);localStorage.setItem('fechaFormacion',Date.now());
       if(cargandoDeNube)return;
@@ -230,7 +211,7 @@
       let tarjeta=document.createElement('div');
       tarjeta.className='tarjeta';tarjeta.draggable=true;tarjeta.dataset.nombre=nombre;
       tarjeta.innerHTML='<div class="foto">'+iniciales(nombre)+badges(nombre)+'</div><p>'+nombre+'</p><div class="stats">PJ '+stats[nombre].pj+' ⚽ '+stats[nombre].goles+' 🎯 '+stats[nombre].asist+'</div><button class="editar">⚙️</button>';
-      tarjeta.ondragstart=function(){if(!desbloqueado)return false;arrastrado=nombre;vieneDe=tarjeta;};
+      tarjeta.ondragstart=function(){if(bloqueadoGlobal)return false;arrastrado=nombre;vieneDe=tarjeta;};
       tarjeta.onclick=function(){if(!puedeEditar())return;document.querySelectorAll('.seleccionado').forEach(function(e){e.classList.remove('seleccionado');});tarjeta.classList.add('seleccionado');arrastrado=nombre;vieneDe=tarjeta;};
       tarjeta.querySelector('.editar').onclick=function(e){e.stopPropagation();abrirMenu(nombre);};
       banca.appendChild(tarjeta);
@@ -258,7 +239,7 @@
         posicion.className='jugador';posicion.dataset.pos=datos[0];
         posicion.style.top=datos[1]+'%';posicion.style.left=datos[2]+'%';posicion.textContent=datos[0];
         if(guardados[i])pintarPosicion(posicion,guardados[i]);
-        posicion.ondragstart=function(){if(!desbloqueado)return false;arrastrado=posicion.dataset.nombre;vieneDe=posicion;};
+        posicion.ondragstart=function(){if(bloqueadoGlobal)return false;arrastrado=posicion.dataset.nombre;vieneDe=posicion;};
         posicion.ondragover=function(e){e.preventDefault();};
         posicion.ondrop=function(){soltarEn(posicion);};
         posicion.onclick=function(){
@@ -310,21 +291,20 @@
     crearCancha();pintarPartidos();pintarTablas();pintarProximo();pintarCandado();
     let panel=document.getElementById('panel');
     panel.ondragover=function(e){e.preventDefault();};
-    function volverABanca(){if(!desbloqueado)return;if(vieneDe&&vieneDe.classList.contains('jugador')){crearTarjeta(arrastrado);vaciar(vieneDe);arrastrado='';vieneDe=null;guardar();}}
+    function volverABanca(){if(bloqueadoGlobal)return;if(vieneDe&&vieneDe.classList.contains('jugador')){crearTarjeta(arrastrado);vaciar(vieneDe);arrastrado='';vieneDe=null;guardar();}}
     panel.ondrop=volverABanca;
     panel.onclick=function(e){if(e.target===panel||e.target===banca)volverABanca();};
 
     db.ref('formacion').on('value',function(snap){
       let data=snap.val();
-      if(!data){document.getElementById('estadoNube').textContent=desbloqueado?'☁️ Nube lista. Arma la formación y se guarda para todos por 7 días.':'🔐 Bloqueado. Solo se puede mirar. Desbloquea para editar.';return;}
-      if(Date.now()-data.guardadoEn>SIETE_DIAS){db.ref('formacion').remove();document.getElementById('estadoNube').textContent='☁️ La formación anterior venció después de 7 días.';return;}
+      if(!data)return;
+      if(Date.now()-data.guardadoEn>SIETE_DIAS){db.ref('formacion').remove();return;}
       cargandoDeNube=true;
       guardados=data.titulares||[];formacionActual=data.formacion||'2-1-2';
       if(data.numeros)numeros=data.numeros;
       capitan=data.capitan||'';
       banca.innerHTML='';plantel.forEach(function(n){if(!guardados.includes(n))crearTarjeta(n);});
       crearCancha();cargandoDeNube=false;
-      document.getElementById('estadoNube').textContent='✅ Formación de la nube cargada. Guardada el '+new Date(data.guardadoEn).toLocaleString('es-CL')+(desbloqueado?'':' 🔐 Bloqueado');
     });
   </script>
 </body>
