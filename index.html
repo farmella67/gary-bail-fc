@@ -45,6 +45,7 @@
     .botones{padding:18px}
     .botones button{background:linear-gradient(135deg,#0033ff,#00ccff);color:white;border:2px solid #ffcc00;padding:11px 20px;margin:5px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:16px;transition:.25s}
     .botones button:hover{transform:translateY(-4px) scale(1.08);background:linear-gradient(135deg,#ffcc00,#ff6600);color:black}
+    #btnCandado{background:linear-gradient(135deg,#ffcc00,#ff6600);color:black}
     .contenedor{display:flex;justify-content:center;gap:20px;padding:20px;flex-wrap:wrap;align-items:flex-start}
     .cancha{width:450px;height:600px;border:4px solid white;border-radius:18px;position:relative;background:repeating-linear-gradient(180deg,#159947 0 60px,#0d7a35 60px 120px);box-shadow:0 0 45px #00ff8855,inset 0 0 60px #0007;overflow:hidden}
     .panel{width:340px;min-height:400px;padding:20px;border-radius:20px;background:linear-gradient(160deg,#002b80,#001133);border:2px solid #00ccff;animation:brillo 3s ease-in-out infinite}
@@ -68,9 +69,7 @@
     .versus span{color:#ffcc00}
     #cuentaRegresiva{font-size:24px;color:#66ffcc;font-weight:bold}
     #btnCalendario{display:none;background:linear-gradient(135deg,#00cc66,#009944);color:white;border:2px solid white;padding:13px 22px;border-radius:25px;font-size:17px;font-weight:bold;cursor:pointer;transition:.25s}
-    #btnCalendario:hover{transform:translateY(-3px) scale(1.06)}
     .partido{background:linear-gradient(90deg,#0033aa,#6600cc);border-left:6px solid #ffcc00;border-radius:12px;padding:13px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;transition:.25s}
-    .partido:hover{transform:scale(1.02)}
     .ganado{color:#66ff66;font-weight:bold}.perdido{color:#ff7777;font-weight:bold}.empatado{color:#ffcc00;font-weight:bold}
     .tablas{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
     .tablaCaja{flex:1;min-width:280px}
@@ -86,9 +85,6 @@
       #btnHamburguesa{display:block}
       #menuLateral{width:240px;height:100vh;position:fixed;top:0;left:0;transform:translateX(-105%);transition:transform .35s ease;border-right:3px solid #ffcc00;border-bottom:none;padding:22px 14px}
       #menuLateral.abierto{transform:translateX(0)}
-      #menuLateral img{display:inline;width:105px}
-      #menuLateral h2{display:block}
-      .btnMenu{display:block;width:100%;margin:10px 0;padding:14px;font-size:17px;text-align:left}
       #contenido{margin-left:0}
       header{padding-top:80px}
       header h1{font-size:34px}.tituloPagina{font-size:32px;padding:0 60px}
@@ -101,19 +97,14 @@
 <body>
   <button id="btnHamburguesa" onclick="alternarMenu()">☰</button>
   <nav id="menuLateral">
-    <img src="escudo.png">
-    <h2>GARY BAIL FC</h2>
+    <img src="escudo.png"><h2>GARY BAIL FC</h2>
     <button class="btnMenu activo" id="btn-inicio" onclick="irA('inicio')">🏠 Inicio</button>
     <button class="btnMenu" id="btn-plantel" onclick="irA('plantel')">⚽ Plantel</button>
     <button class="btnMenu" id="btn-partidos" onclick="irA('partidos')">🏆 Partidos y Stats</button>
   </nav>
   <main id="contenido">
     <section class="pagina activa" id="pagina-inicio">
-      <header>
-        <img src="escudo.png">
-        <h1>GARY BAIL FC</h1>
-        <p>Pichilemu - Fútbol 6 - Temporada 2027</p>
-      </header>
+      <header><img src="escudo.png"><h1>GARY BAIL FC</h1><p>Pichilemu - Fútbol 6 - Temporada 2027</p></header>
       <div class="seccion">
         <h2>👥 QUIÉNES SOMOS</h2>
         <p>Somos <b style="color:#ffcc00;">Gary Bail FC</b>, un equipo de fútbol 6 de Pichilemu. El nombre nació por un meme, por esa frase legendaria: <i>"¿Qué te hace el Gary Bail cvl1@0? posta"</i> Y nos quedó perfecto.</p>
@@ -125,12 +116,11 @@
         <img class="fotoEquipo" src="foto3.jpg" alt="Foto de celebración">
       </div>
       <div class="seccion">
-        <h2>🤝 AUSPICIADORES OFICIALES</h2>
-        <p>Gracias a quienes creen en el Gary Bail.</p>
+        <h2>🤝 AUSPICIADORES OFICIALES</h2><p>Gracias a quienes creen en el Gary Bail.</p>
         <div class="auspiciadores">
-          <div class="auspiciador"><img src="auspiciador1.png" alt="Logo Carnicería Chapala"><h3>Carnicería Chapala</h3><p>"La carne oficial del tercer tiempo"</p></div>
-          <div class="auspiciador"><img src="auspiciador2.png" alt="Logo Gattavara SACI"><h3>Gattavara SACI</h3><p>"Apoyando al Gary Bail desde siempre"</p></div>
-          <div class="auspiciador"><img src="auspiciador3.png" alt="Logo Buses Transantin"><h3>Buses Transantin</h3><p>"Te llevamos a donde juegue el Gary"</p></div>
+          <div class="auspiciador"><img src="auspiciador1.png"><h3>Carnicería Chapala</h3><p>"La carne oficial del tercer tiempo"</p></div>
+          <div class="auspiciador"><img src="auspiciador2.png"><h3>Gattavara SACI</h3><p>"Apoyando al Gary Bail desde siempre"</p></div>
+          <div class="auspiciador"><img src="auspiciador3.png"><h3>Buses Transantin</h3><p>"Te llevamos a donde juegue el Gary"</p></div>
         </div>
       </div>
       <button class="btnWapetones" onclick="irA('plantel')">👉 ¿Querés armar a los wapetones de Gary Bail FC? 👈</button>
@@ -140,6 +130,7 @@
       <h1 class="tituloPagina">⚽ ARMÁ A LOS WAPETONES</h1>
       <p id="estadoNube">☁️ Conectando con la nube...</p>
       <div class="botones">
+        <button id="btnCandado" onclick="alternarCandado()">🔐 Desbloquear para editar</button><br>
         <button onclick="cambiarFormacion('2-1-2')">2-1-2</button>
         <button onclick="cambiarFormacion('2-2-1')">2-2-1</button>
         <button onclick="cambiarFormacion('1-2-2')">1-2-2</button>
@@ -148,72 +139,59 @@
       </div>
       <div class="contenedor">
         <div class="cancha" id="cancha"><div class="linea"></div><div class="circulo"></div></div>
-        <div class="panel" id="panel">
-          <h2>🪑 BANCA</h2>
-          <p style="color:#aaccff;font-size:13px;">Toca un jugador y después una posición. ⚙️ para el número</p>
-          <div class="banca" id="banca"></div>
-        </div>
+        <div class="panel" id="panel"><h2>🪑 BANCA</h2><p style="color:#aaccff;font-size:13px;">Toca un jugador y después una posición. ⚙️ para el número</p><div class="banca" id="banca"></div></div>
       </div>
     </section>
 
     <section class="pagina" id="pagina-partidos">
       <h1 class="tituloPagina">🏆 PARTIDOS Y STATS</h1>
-      <div class="seccion">
-        <h2>🔥 PRÓXIMO PARTIDO</h2>
-        <div class="versus">GARY BAIL <span>VS</span> <span id="proximoRival">Por definir</span></div>
-        <p id="proximoDatos">Todavía no hay próximo partido cargado</p>
-        <p id="cuentaRegresiva"></p>
-        <button id="btnCalendario" onclick="agregarCalendario()">📅 Agregar a mi calendario</button>
-      </div>
-      <div class="seccion">
-        <h2>📅 ÚLTIMOS 5 PARTIDOS</h2>
-        <p id="resumenPartidos" style="color:#aaccff;"></p>
-        <div id="listaPartidos"></div>
-      </div>
-      <div class="seccion">
-        <h2>🏆 ESTADÍSTICAS</h2>
-        <div class="tablas">
-          <div class="tablaCaja"><h3>⚽ Goleadores</h3><table><tr><th>#</th><th>Jugador</th><th>PJ</th><th>Goles</th></tr><tbody id="tablaGoleadores"></tbody></table></div>
-          <div class="tablaCaja"><h3>🎯 Asistidores</h3><table><tr><th>#</th><th>Jugador</th><th>PJ</th><th>Asist.</th></tr><tbody id="tablaAsistidores"></tbody></table></div>
-        </div>
-      </div>
+      <div class="seccion"><h2>🔥 PRÓXIMO PARTIDO</h2><div class="versus">GARY BAIL <span>VS</span> <span id="proximoRival">Por definir</span></div><p id="proximoDatos">Todavía no hay próximo partido cargado</p><p id="cuentaRegresiva"></p><button id="btnCalendario" onclick="agregarCalendario()">📅 Agregar a mi calendario</button></div>
+      <div class="seccion"><h2>📅 ÚLTIMOS 5 PARTIDOS</h2><p id="resumenPartidos" style="color:#aaccff;"></p><div id="listaPartidos"></div></div>
+      <div class="seccion"><h2>🏆 ESTADÍSTICAS</h2><div class="tablas">
+        <div class="tablaCaja"><h3>⚽ Goleadores</h3><table><tr><th>#</th><th>Jugador</th><th>PJ</th><th>Goles</th></tr><tbody id="tablaGoleadores"></tbody></table></div>
+        <div class="tablaCaja"><h3>🎯 Asistidores</h3><table><tr><th>#</th><th>Jugador</th><th>PJ</th><th>Asist.</th></tr><tbody id="tablaAsistidores"></tbody></table></div>
+      </div></div>
     </section>
   </main>
 
-  <div id="menu">
-    <h3 id="menuNombre"></h3>
-    <p>Número: <select id="menuNumero"></select></p>
-    <p><button onclick="hacerCapitan()">©️ Hacer capitán</button></p>
-    <button onclick="cerrarMenu()">✅ Listo</button>
-  </div>
+  <div id="menu"><h3 id="menuNombre"></h3><p>Número: <select id="menuNumero"></select></p><p><button onclick="hacerCapitan()">©️ Hacer capitán</button></p><button onclick="cerrarMenu()">✅ Listo</button></div>
 
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
   <script>
-    let proximo = null;
-    let partidos = [];
-    let stats = {
-      'Iván Polanco':{pj:0,goles:0,asist:0},'Fiorenzo Armella':{pj:0,goles:0,asist:0},
-      'Christofer Morales':{pj:0,goles:0,asist:0},'Benito Altamirano':{pj:0,goles:0,asist:0},
-      'Ignacio Gattavara':{pj:0,goles:0,asist:0},'Francisco Gattavara':{pj:0,goles:0,asist:0},
-      'Miguel Moraga':{pj:0,goles:0,asist:0},'Cesar Cornejo':{pj:0,goles:0,asist:0},
-      'Marcelo Negrete':{pj:0,goles:0,asist:0},'Franco Aleuy':{pj:0,goles:0,asist:0},
-      'Alonso Rojas':{pj:0,goles:0,asist:0},'Vicente Almonacid':{pj:0,goles:0,asist:0}
-    };
+    let proximo=null; let partidos=[];
+    let stats={'Iván Polanco':{pj:0,goles:0,asist:0},'Fiorenzo Armella':{pj:0,goles:0,asist:0},'Christofer Morales':{pj:0,goles:0,asist:0},'Benito Altamirano':{pj:0,goles:0,asist:0},'Ignacio Gattavara':{pj:0,goles:0,asist:0},'Francisco Gattavara':{pj:0,goles:0,asist:0},'Miguel Moraga':{pj:0,goles:0,asist:0},'Cesar Cornejo':{pj:0,goles:0,asist:0},'Marcelo Negrete':{pj:0,goles:0,asist:0},'Franco Aleuy':{pj:0,goles:0,asist:0},'Alonso Rojas':{pj:0,goles:0,asist:0},'Vicente Almonacid':{pj:0,goles:0,asist:0}};
 
-    // ☁️ NUBE FIREBASE
-    const firebaseConfig = {
-      apiKey: "AIzaSyCDmT0gCcTPG_1U4M186aFr0HNjd8orcoQ",
-      authDomain: "gary-bail-fc.firebaseapp.com",
-      databaseURL: "https://gary-bail-fc-default-rtdb.firebaseio.com",
-      projectId: "gary-bail-fc",
-      storageBucket: "gary-bail-fc.firebasestorage.app",
-      messagingSenderId: "288272051176",
-      appId: "1:288272051176:web:07c6632e45bd296af1125d"
-    };
+    const firebaseConfig={apiKey:"AIzaSyCDmT0gCcTPG_1U4M186aFr0HNjd8orcoQ",authDomain:"gary-bail-fc.firebaseapp.com",databaseURL:"https://gary-bail-fc-default-rtdb.firebaseio.com",projectId:"gary-bail-fc",storageBucket:"gary-bail-fc.firebasestorage.app",messagingSenderId:"288272051176",appId:"1:288272051176:web:07c6632e45bd296af1125d"};
     firebase.initializeApp(firebaseConfig);
-    const db = firebase.database();
-    let cargandoDeNube = false;
+    const db=firebase.database();
+    let cargandoDeNube=false;
+
+    // 🔐 CANDADO
+    const CLAVE_EQUIPO='6767';
+    let desbloqueado=sessionStorage.getItem('garyDesbloqueado')==='si';
+    function pintarCandado(){
+      document.getElementById('btnCandado').textContent=desbloqueado?'🔓 Desbloqueado, toca para bloquear':'🔐 Desbloquear para editar';
+    }
+    function alternarCandado(){
+      if(desbloqueado){
+        desbloqueado=false;sessionStorage.removeItem('garyDesbloqueado');pintarCandado();
+        document.getElementById('estadoNube').textContent='🔐 Bloqueado. Solo se puede mirar.';
+        return;
+      }
+      let clave=prompt('🔐 Clave del equipo:');
+      if(clave===CLAVE_EQUIPO){
+        desbloqueado=true;sessionStorage.setItem('garyDesbloqueado','si');pintarCandado();
+        document.getElementById('estadoNube').textContent='🔓 Desbloqueado. Ahora sí puedes editar.';
+      }else if(clave!==null){
+        alert('❌ Clave incorrecta po bro');
+      }
+    }
+    function puedeEditar(){
+      if(desbloqueado)return true;
+      alert('🔐 Está bloqueado. Aprieta "Desbloquear para editar" y pone la clave del equipo.');
+      return false;
+    }
 
     function alternarMenu(){document.getElementById('menuLateral').classList.toggle('abierto');}
     function irA(pagina){
@@ -224,32 +202,23 @@
       document.getElementById('menuLateral').classList.remove('abierto');
       window.scrollTo({top:0,behavior:'smooth'});
     }
-
     let plantel=['Iván Polanco','Fiorenzo Armella','Christofer Morales','Benito Altamirano','Ignacio Gattavara','Francisco Gattavara','Miguel Moraga','Cesar Cornejo','Marcelo Negrete','Franco Aleuy','Alonso Rojas','Vicente Almonacid'];
     let numeros=JSON.parse(localStorage.getItem('numeros')||'{}');
     let capitan=localStorage.getItem('capitan')||'';
     plantel.forEach(function(n,i){if(!numeros[n])numeros[n]=i+1;});
     let SIETE_DIAS=7*24*60*60*1000;
-
-    let formaciones={
-      '2-1-2':[['POR',12,50],['DEF',35,25],['DEF',35,75],['MED',58,50],['DEL',82,25],['DEL',82,75]],
-      '2-2-1':[['POR',12,50],['DEF',35,25],['DEF',35,75],['MED',60,25],['MED',60,75],['DEL',85,50]],
-      '1-2-2':[['POR',12,50],['DEF',35,50],['MED',58,25],['MED',58,75],['DEL',82,25],['DEL',82,75]],
-      '3-1-1':[['POR',12,50],['DEF',35,20],['DEF',35,50],['DEF',35,80],['MED',62,50],['DEL',85,50]]
-    };
+    let formaciones={'2-1-2':[['POR',12,50],['DEF',35,25],['DEF',35,75],['MED',58,50],['DEL',82,25],['DEL',82,75]],'2-2-1':[['POR',12,50],['DEF',35,25],['DEF',35,75],['MED',60,25],['MED',60,75],['DEL',85,50]],'1-2-2':[['POR',12,50],['DEF',35,50],['MED',58,25],['MED',58,75],['DEL',82,25],['DEL',82,75]],'3-1-1':[['POR',12,50],['DEF',35,20],['DEF',35,50],['DEF',35,80],['MED',62,50],['DEL',85,50]]};
     let cancha=document.getElementById('cancha'),banca=document.getElementById('banca');
     let arrastrado='',vieneDe=null,editando='';
     let formacionActual=localStorage.getItem('formacion')||'2-1-2';
     let guardados=JSON.parse(localStorage.getItem('titulares')||'[]');
-
     function iniciales(n){let p=n.split(' ');return(p[0][0]+p[1][0]).toUpperCase();}
     function nombreCorto(n){return n.split(' ')[0];}
     function guardarNumeros(){localStorage.setItem('numeros',JSON.stringify(numeros));localStorage.setItem('capitan',capitan);guardar();}
     function guardar(){
+      if(!desbloqueado&&!cargandoDeNube)return;
       let t=[];document.querySelectorAll('.jugador').forEach(function(p){t.push(p.dataset.nombre||'');});
-      localStorage.setItem('titulares',JSON.stringify(t));
-      localStorage.setItem('formacion',formacionActual);
-      localStorage.setItem('fechaFormacion',Date.now());
+      localStorage.setItem('titulares',JSON.stringify(t));localStorage.setItem('formacion',formacionActual);localStorage.setItem('fechaFormacion',Date.now());
       if(cargandoDeNube)return;
       document.getElementById('estadoNube').textContent='☁️ Guardando para todos...';
       db.ref('formacion').set({titulares:t,formacion:formacionActual,numeros:numeros,capitan:capitan,guardadoEn:Date.now()})
@@ -261,8 +230,8 @@
       let tarjeta=document.createElement('div');
       tarjeta.className='tarjeta';tarjeta.draggable=true;tarjeta.dataset.nombre=nombre;
       tarjeta.innerHTML='<div class="foto">'+iniciales(nombre)+badges(nombre)+'</div><p>'+nombre+'</p><div class="stats">PJ '+stats[nombre].pj+' ⚽ '+stats[nombre].goles+' 🎯 '+stats[nombre].asist+'</div><button class="editar">⚙️</button>';
-      tarjeta.ondragstart=function(){arrastrado=nombre;vieneDe=tarjeta;};
-      tarjeta.onclick=function(){document.querySelectorAll('.seleccionado').forEach(function(e){e.classList.remove('seleccionado');});tarjeta.classList.add('seleccionado');arrastrado=nombre;vieneDe=tarjeta;};
+      tarjeta.ondragstart=function(){if(!desbloqueado)return false;arrastrado=nombre;vieneDe=tarjeta;};
+      tarjeta.onclick=function(){if(!puedeEditar())return;document.querySelectorAll('.seleccionado').forEach(function(e){e.classList.remove('seleccionado');});tarjeta.classList.add('seleccionado');arrastrado=nombre;vieneDe=tarjeta;};
       tarjeta.querySelector('.editar').onclick=function(e){e.stopPropagation();abrirMenu(nombre);};
       banca.appendChild(tarjeta);
     }
@@ -274,6 +243,7 @@
     }
     function vaciar(posicion){posicion.innerHTML=posicion.dataset.pos;posicion.style.borderStyle='dashed';posicion.draggable=false;delete posicion.dataset.nombre;}
     function soltarEn(posicion){
+      if(!puedeEditar())return;
       if(!arrastrado||vieneDe===posicion)return;
       if(posicion.dataset.nombre)crearTarjeta(posicion.dataset.nombre);
       pintarPosicion(posicion,arrastrado);
@@ -288,21 +258,19 @@
         posicion.className='jugador';posicion.dataset.pos=datos[0];
         posicion.style.top=datos[1]+'%';posicion.style.left=datos[2]+'%';posicion.textContent=datos[0];
         if(guardados[i])pintarPosicion(posicion,guardados[i]);
-        posicion.ondragstart=function(){arrastrado=posicion.dataset.nombre;vieneDe=posicion;};
+        posicion.ondragstart=function(){if(!desbloqueado)return false;arrastrado=posicion.dataset.nombre;vieneDe=posicion;};
         posicion.ondragover=function(e){e.preventDefault();};
         posicion.ondrop=function(){soltarEn(posicion);};
         posicion.onclick=function(){
+          if(!puedeEditar())return;
           if(arrastrado&&vieneDe!==posicion)soltarEn(posicion);
           else if(posicion.dataset.nombre){document.querySelectorAll('.seleccionado').forEach(function(e){e.classList.remove('seleccionado');});posicion.classList.add('seleccionado');arrastrado=posicion.dataset.nombre;vieneDe=posicion;}
         };
         cancha.appendChild(posicion);
       });
     }
-    function cambiarFormacion(nombre){guardados=[];document.querySelectorAll('.jugador').forEach(function(p){guardados.push(p.dataset.nombre||'');});formacionActual=nombre;crearCancha();guardar();}
-    function borrarTodo(){
-      localStorage.removeItem('titulares');localStorage.removeItem('formacion');localStorage.removeItem('fechaFormacion');
-      db.ref('formacion').remove().then(function(){location.reload();});
-    }
+    function cambiarFormacion(nombre){if(!puedeEditar())return;guardados=[];document.querySelectorAll('.jugador').forEach(function(p){guardados.push(p.dataset.nombre||'');});formacionActual=nombre;crearCancha();guardar();}
+    function borrarTodo(){if(!puedeEditar())return;localStorage.removeItem('titulares');localStorage.removeItem('formacion');localStorage.removeItem('fechaFormacion');db.ref('formacion').remove().then(function(){location.reload();});}
     function agregarCalendario(){
       if(!proximo)return;
       let inicio=new Date(proximo.fecha);let fin=new Date(inicio.getTime()+60*60*1000);
@@ -310,29 +278,15 @@
       let ics='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nDTSTART:'+formato(inicio)+'\r\nDTEND:'+formato(fin)+'\r\nSUMMARY:Gary Bail FC vs '+proximo.rival+'\r\nLOCATION:'+(proximo.lugar||'')+'\r\nDESCRIPTION:¿Pa esta wea vinimos a jugar?\r\nEND:VEVENT\r\nEND:VCALENDAR';
       let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));link.download='gary-bail-partido.ics';link.click();
     }
-    function pintarProximo(){
-      if(!proximo)return;
-      document.getElementById('proximoRival').textContent=proximo.rival;
-      let f=new Date(proximo.fecha);
-      document.getElementById('proximoDatos').textContent='📅 '+f.toLocaleString()+(proximo.lugar?' - 📍 '+proximo.lugar:'');
-      document.getElementById('btnCalendario').style.display='inline-block';actualizarCuenta();
-    }
-    function actualizarCuenta(){
-      if(!proximo)return;
-      let falta=new Date(proximo.fecha)-new Date();let el=document.getElementById('cuentaRegresiva');
-      if(falta<=0){el.textContent='🔥 ¡ES HOY, A JUGAR!';return;}
-      let d=Math.floor(falta/86400000),h=Math.floor(falta%86400000/3600000),m=Math.floor(falta%3600000/60000);
-      el.textContent='⏳ Faltan '+d+' días, '+h+' horas y '+m+' minutos';
-    }
+    function pintarProximo(){if(!proximo)return;document.getElementById('proximoRival').textContent=proximo.rival;let f=new Date(proximo.fecha);document.getElementById('proximoDatos').textContent='📅 '+f.toLocaleString()+(proximo.lugar?' - 📍 '+proximo.lugar:'');document.getElementById('btnCalendario').style.display='inline-block';actualizarCuenta();}
+    function actualizarCuenta(){if(!proximo)return;let falta=new Date(proximo.fecha)-new Date();let el=document.getElementById('cuentaRegresiva');if(falta<=0){el.textContent='🔥 ¡ES HOY, A JUGAR!';return;}let d=Math.floor(falta/86400000),h=Math.floor(falta%86400000/3600000),m=Math.floor(falta%3600000/60000);el.textContent='⏳ Faltan '+d+' días, '+h+' horas y '+m+' minutos';}
     setInterval(actualizarCuenta,60000);
     function pintarPartidos(){
       let lista=document.getElementById('listaPartidos');lista.innerHTML='';let g=0,e=0,p=0;
       partidos.forEach(function(partido){if(partido.gf>partido.gc)g++;else if(partido.gf<partido.gc)p++;else e++;});
       partidos.slice(-5).reverse().forEach(function(partido){
         let resultado,clase;
-        if(partido.gf>partido.gc){resultado='GANADO';clase='ganado';}
-        else if(partido.gf<partido.gc){resultado='PERDIDO';clase='perdido';}
-        else{resultado='EMPATE';clase='empatado';}
+        if(partido.gf>partido.gc){resultado='GANADO';clase='ganado';}else if(partido.gf<partido.gc){resultado='PERDIDO';clase='perdido';}else{resultado='EMPATE';clase='empatado';}
         let div=document.createElement('div');div.className='partido';
         div.innerHTML='<span>'+(partido.fecha||'Sin fecha')+'</span><b>Gary Bail '+partido.gf+' - '+partido.gc+' '+partido.rival+'</b><span class="'+clase+'">'+resultado+'</span>';
         lista.appendChild(div);
@@ -347,41 +301,30 @@
     }
     let menuNumero=document.getElementById('menuNumero');
     for(let i=1;i<=99;i++){let op=document.createElement('option');op.value=i;op.textContent=i;menuNumero.appendChild(op);}
-    function abrirMenu(nombre){editando=nombre;document.getElementById('menuNombre').textContent=nombre;menuNumero.value=numeros[nombre];document.getElementById('menu').style.display='block';}
+    function abrirMenu(nombre){if(!puedeEditar())return;editando=nombre;document.getElementById('menuNombre').textContent=nombre;menuNumero.value=numeros[nombre];document.getElementById('menu').style.display='block';}
     menuNumero.onchange=function(){numeros[editando]=parseInt(menuNumero.value);guardarNumeros();refrescar();};
     function hacerCapitan(){capitan=editando;guardarNumeros();refrescar();}
     function cerrarMenu(){document.getElementById('menu').style.display='none';}
-    function refrescar(){
-      guardados=[];document.querySelectorAll('.jugador').forEach(function(p){guardados.push(p.dataset.nombre||'');});
-      banca.innerHTML='';plantel.forEach(function(n){if(!guardados.includes(n))crearTarjeta(n);});
-      crearCancha();pintarTablas();
-    }
+    function refrescar(){guardados=[];document.querySelectorAll('.jugador').forEach(function(p){guardados.push(p.dataset.nombre||'');});banca.innerHTML='';plantel.forEach(function(n){if(!guardados.includes(n))crearTarjeta(n);});crearCancha();pintarTablas();}
     plantel.forEach(function(n){if(!guardados.includes(n))crearTarjeta(n);});
-    crearCancha();pintarPartidos();pintarTablas();pintarProximo();
+    crearCancha();pintarPartidos();pintarTablas();pintarProximo();pintarCandado();
     let panel=document.getElementById('panel');
     panel.ondragover=function(e){e.preventDefault();};
-    function volverABanca(){if(vieneDe&&vieneDe.classList.contains('jugador')){crearTarjeta(arrastrado);vaciar(vieneDe);arrastrado='';vieneDe=null;guardar();}}
+    function volverABanca(){if(!desbloqueado)return;if(vieneDe&&vieneDe.classList.contains('jugador')){crearTarjeta(arrastrado);vaciar(vieneDe);arrastrado='';vieneDe=null;guardar();}}
     panel.ondrop=volverABanca;
     panel.onclick=function(e){if(e.target===panel||e.target===banca)volverABanca();};
 
-    // ☁️ ESCUCHAR LA NUBE: lo que guarde uno, lo ven todos
     db.ref('formacion').on('value',function(snap){
       let data=snap.val();
-      if(!data){document.getElementById('estadoNube').textContent='☁️ Nube lista. Arma la formación y se guarda para todos por 7 días.';return;}
-      if(Date.now()-data.guardadoEn>SIETE_DIAS){
-        db.ref('formacion').remove();
-        document.getElementById('estadoNube').textContent='☁️ La formación anterior venció después de 7 días.';
-        return;
-      }
+      if(!data){document.getElementById('estadoNube').textContent=desbloqueado?'☁️ Nube lista. Arma la formación y se guarda para todos por 7 días.':'🔐 Bloqueado. Solo se puede mirar. Desbloquea para editar.';return;}
+      if(Date.now()-data.guardadoEn>SIETE_DIAS){db.ref('formacion').remove();document.getElementById('estadoNube').textContent='☁️ La formación anterior venció después de 7 días.';return;}
       cargandoDeNube=true;
-      guardados=data.titulares||[];
-      formacionActual=data.formacion||'2-1-2';
+      guardados=data.titulares||[];formacionActual=data.formacion||'2-1-2';
       if(data.numeros)numeros=data.numeros;
       capitan=data.capitan||'';
       banca.innerHTML='';plantel.forEach(function(n){if(!guardados.includes(n))crearTarjeta(n);});
-      crearCancha();
-      cargandoDeNube=false;
-      document.getElementById('estadoNube').textContent='✅ Formación de la nube cargada. Guardada el '+new Date(data.guardadoEn).toLocaleString('es-CL');
+      crearCancha();cargandoDeNube=false;
+      document.getElementById('estadoNube').textContent='✅ Formación de la nube cargada. Guardada el '+new Date(data.guardadoEn).toLocaleString('es-CL')+(desbloqueado?'':' 🔐 Bloqueado');
     });
   </script>
 </body>
